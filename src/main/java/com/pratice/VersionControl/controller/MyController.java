@@ -8,6 +8,12 @@ public class MyController {
 
     @GetMapping("/")
     public String sayHello(){
+
         return "App is running";
+    }
+
+    @GetMapping("/bye")
+    public String sayBye(){
+        return "Good Bye";
     }
 }
