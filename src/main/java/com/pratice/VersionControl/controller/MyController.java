@@ -10,4 +10,9 @@ public class MyController {
     public String sayHello(){
         return "App is running";
     }
+
+    @GetMapping("/login")
+    public String login(){
+        return "Login Successfully";
+    }
 }
